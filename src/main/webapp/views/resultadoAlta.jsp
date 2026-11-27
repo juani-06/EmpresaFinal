@@ -34,7 +34,7 @@
 <main>
     <h1>Alta de empleado</h1>
     <p>${mensaje}</p>
-    <a href="${pageContext.request.contextPath}/controlador?accion=alta">Crear otro</a>
+    <a href="${pageContext.request.contextPath}/spring/alta">Crear otro</a>
     <a href="${pageContext.request.contextPath}/index.jsp">Volver al menú</a>
 </main>
 </body>

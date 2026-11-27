@@ -146,13 +146,9 @@
                             <td><c:out value="${empleado.anyosTrabajados}"/></td>
 
                             <td>
-                                <form action="${pageContext.request.contextPath}/controlador"
+                                <form action="${pageContext.request.contextPath}/spring/eliminar"
                                       method="post"
                                       onsubmit="return confirm('¿Seguro que quieres eliminar este empleado y su nómina?');">
-
-                                    <input type="hidden"
-                                           name="accion"
-                                           value="eliminar">
 
                                     <input type="hidden"
                                            name="dni"

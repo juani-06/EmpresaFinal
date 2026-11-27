@@ -63,7 +63,7 @@
         <p class="mensaje"><c:out value="${mensaje}"/></p>
     </c:if>
 
-    <form action="${pageContext.request.contextPath}/controlador" method="post">
+    <form action="${pageContext.request.contextPath}/spring/alta" method="post">
 
         <input type="hidden" name="accion" value="alta">
 

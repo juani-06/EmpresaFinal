@@ -92,25 +92,25 @@
     <div class="menu">
 
         <a class="opcion"
-           href="${pageContext.request.contextPath}/controlador?accion=listar">
+           href="${pageContext.request.contextPath}/spring/empleados">
             <h2>Listado de empleados</h2>
             <p>Consultar los empleados registrados en la base de datos.</p>
         </a>
 
         <a class="opcion"
-           href="${pageContext.request.contextPath}/controlador?accion=salario">
+           href="${pageContext.request.contextPath}/spring/salario">
             <h2>Consultar salario por DNI</h2>
             <p>Consultar el salario de un empleado introduciendo su DNI.</p>
         </a>
 
         <a class="opcion"
-           href="${pageContext.request.contextPath}/controlador?accion=buscar">
+           href="${pageContext.request.contextPath}/spring/buscar">
             <h2>Buscar empleados</h2>
             <p>Localizar empleados utilizando sus datos.</p>
         </a>
 
         <a class="opcion"
-           href="${pageContext.request.contextPath}/controlador?accion=alta">
+           href="${pageContext.request.contextPath}/spring/alta">
             <h2>Alta de empleados</h2>
             <p>Registrar un nuevo empleado y calcular su nómina inicial.</p>
         </a>

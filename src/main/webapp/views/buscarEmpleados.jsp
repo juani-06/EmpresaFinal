@@ -122,8 +122,7 @@
         </p>
     </c:if>
 
-    <form action="${pageContext.request.contextPath}/controlador"
-          method="post">
+    <form action="${pageContext.request.contextPath}/spring/buscar" method="post">
 
         <input type="hidden" name="accion" value="buscar">
 

@@ -121,10 +121,8 @@
     <p>Introduce el DNI del empleado para consultar su nómina.</p>
 
     <div class="tarjeta">
-        <form action="${pageContext.request.contextPath}/controlador"
+        <form action="${pageContext.request.contextPath}/spring/salario"
               method="post">
-
-            <input type="hidden" name="accion" value="salario">
 
             <label for="dni">DNI del empleado</label>
 

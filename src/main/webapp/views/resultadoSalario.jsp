@@ -144,7 +144,7 @@
 
         <div class="acciones">
             <a class="boton"
-               href="${pageContext.request.contextPath}/controlador?accion=salario">
+               href="${pageContext.request.contextPath}/spring/salario">
                 Consultar otro DNI
             </a>
 

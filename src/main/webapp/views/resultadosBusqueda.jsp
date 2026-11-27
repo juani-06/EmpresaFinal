@@ -102,7 +102,7 @@
     </c:choose>
 
     <a class="volver"
-       href="${pageContext.request.contextPath}/controlador?accion=buscar">
+       href="${pageContext.request.contextPath}/spring/buscar">
         Volver a buscar
     </a>
 
