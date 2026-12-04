@@ -1,21 +1,19 @@
 package springconfig;
 
-import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.builder.SpringApplicationBuilder;
+import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;
 
-public class WebAppInitializer extends AbstractAnnotationConfigDispatcherServletInitializer {
+@SpringBootApplication(scanBasePackages = {"springconfig", "springcontroller"})
+public class WebAppInitializer extends SpringBootServletInitializer {
 
-    @Override
-    protected Class<?>[] getRootConfigClasses() {
-        return null;
+    public static void main(String[] args) {
+        SpringApplication.run(WebAppInitializer.class, args);
     }
 
     @Override
-    protected Class<?>[] getServletConfigClasses() {
-        return new Class[]{WebConfig.class};
-    }
-
-    @Override
-    protected String[] getServletMappings() {
-        return new String[]{"/"};
+    protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
+        return application.sources(WebAppInitializer.class);
     }
 }
